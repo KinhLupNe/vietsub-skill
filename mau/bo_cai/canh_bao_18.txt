@@ -1,0 +1,11 @@
+﻿CẢNH BÁO: NỘI DUNG DÀNH CHO NGƯỜI TỪ 18 TUỔI TRỞ LÊN
+
+Bản Việt hóa này dành cho game người lớn "<Tên game>".
+Game có nội dung tình dục và bạo lực hư cấu. Tất cả nhân vật trong game đều là người trưởng thành.
+Chỉ cài đặt nếu bạn đủ 18 tuổi và việc sử dụng nội dung này hợp pháp nơi bạn sống.
+
+Việt hóa: <credit>
+
+- Bộ cài chỉ THÊM file vào thư mục game (BepInEx, plugin Việt hóa, bản dịch, ảnh), không sửa file gốc của game.
+- Gỡ cài: Control Panel > Programs, hoặc chạy GoCaiDat_VietHoa.bat trong thư mục game. Game trở về nguyên bản, save game giữ nguyên.
+- Lần đầu mở game sau khi cài sẽ hơi lâu hơn bình thường (BepInEx khởi tạo).
